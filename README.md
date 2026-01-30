@@ -1,5 +1,4 @@
-# Incident-Response-Case-Study-network-security-lab-analysis-
-NSIT Incident Response (network-security-lab-analysis)
+# Incident Response Case Study (network-security-lab-analysis)
 
 Incident Response Analysis Report (IR-2026-05)
 Analyst: [Bekeh Aniekan]
